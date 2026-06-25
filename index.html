@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prime Estate | Pasuri të Paluajtshme Luksoze</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <canvas id="bg-canvas"></canvas>
+
+  <div class="content">
+
+    <!-- NAV -->
+    <nav id="navbar">
+      <a class="logo" href="#">
+        <span class="logo-main">Prime Estate</span>
+        <span class="logo-sub">Pasuri të Paluajtshme</span>
+      </a>
+      <ul id="nav-menu">
+        <li><a href="#properties" onclick="closeMenu()">Pronat</a></li>
+        <li><a href="#services" onclick="closeMenu()">Shërbimet</a></li>
+        <li><a href="#why" onclick="closeMenu()">Rreth Nesh</a></li>
+        <li><a href="#team" onclick="closeMenu()">Ekipi</a></li>
+        <li><a href="#cta" class="btn-nav" onclick="closeMenu()">Na Kontakto</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- HERO -->
+    <section id="hero">
+      <div class="hero-content">
+        <div class="hero-eyebrow">
+          <div class="hero-eyebrow-line"></div>
+          <span>Tiranë · Shqipëri · Est. 2008</span>
+        </div>
+        <h1 class="hero-title">
+          Gjej Shtëpinë<br>
+          <em>e Ëndrrave Tuaja.</em>
+        </h1>
+        <p class="hero-sub">
+          Agjencia më e besuar e pasurive të paluajtshme në Shqipëri. Prona luksoze, ekip profesional, rezultate të garantuara.
+        </p>
+        <div class="hero-actions">
+          <button class="btn-primary" onclick="document.getElementById('properties').scrollIntoView({behavior:'smooth'})">Shfleto Pronat</button>
+          <button class="btn-ghost" onclick="document.getElementById('cta').scrollIntoView({behavior:'smooth'})">Takohu Me Ne →</button>
+        </div>
+      </div>
+      <div class="hero-bar">
+        <div class="hero-bar-item">
+          <div>
+            <div class="hbi-num">850+</div>
+            <div class="hbi-label">Prona<br>të Shitura</div>
+          </div>
+        </div>
+        <div class="hero-bar-item">
+          <div>
+            <div class="hbi-num">16</div>
+            <div class="hbi-label">Vite<br>Eksperiencë</div>
+          </div>
+        </div>
+        <div class="hero-bar-item">
+          <div>
+            <div class="hbi-num">1200+</div>
+            <div class="hbi-label">Klientë<br>të Kënaqur</div>
+          </div>
+        </div>
+        <div class="hero-bar-item">
+          <div>
+            <div class="hbi-num">98%</div>
+            <div class="hbi-label">Shkallë<br>Satisfaksioni</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TICKER -->
+    <div class="ticker">
+      <div class="ticker-inner">
+        Apartamente Luksoze <span class="gold">◆</span>
+        Vilë Private <span class="gold">◆</span>
+        Penthouse <span class="gold">◆</span>
+        Zyrë Biznesi <span class="gold">◆</span>
+        Investime të Sigurta <span class="gold">◆</span>
+        Tiranë &amp; Durrës <span class="gold">◆</span>
+        Sarandë &amp; Vlorë <span class="gold">◆</span>
+        Shitje &amp; Qira <span class="gold">◆</span>
+        Konsultim Falas <span class="gold">◆</span>
+        Apartamente Luksoze <span class="gold">◆</span>
+        Vilë Private <span class="gold">◆</span>
+        Penthouse <span class="gold">◆</span>
+        Zyrë Biznesi <span class="gold">◆</span>
+        Investime të Sigurta <span class="gold">◆</span>
+        Tiranë &amp; Durrës <span class="gold">◆</span>
+        Sarandë &amp; Vlorë <span class="gold">◆</span>
+        Shitje &amp; Qira <span class="gold">◆</span>
+        Konsultim Falas <span class="gold">◆</span>
+      </div>
+    </div>
+
+    <!-- PROPERTIES -->
+    <section id="properties">
+      <div class="props-header">
+        <div>
+          <div class="label"><div class="label-line"></div><span>Prona të Zgjedhura</span></div>
+          <h2 class="h2">Koleksioni <em>Aktual</em></h2>
+        </div>
+        <div class="props-filter">
+          <button class="filter-btn active">Të Gjitha</button>
+          <button class="filter-btn">Shitje</button>
+          <button class="filter-btn">Qira</button>
+          <button class="filter-btn">Investim</button>
+        </div>
+      </div>
+      <div class="props-grid">
+
+        <div class="prop-card">
+          <div class="prop-img">
+            <img class="prop-img-bg" src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&q=80" alt="Vilë Prishtinë" />
+            <div class="prop-badge badge-new">E Re</div>
+            <div class="prop-price-tag">€ 245,000</div>
+          </div>
+          <div class="prop-info">
+            <div class="prop-location">📍 Arbëria, Prishtinë</div>
+            <div class="prop-name">Vilë Private · Oborr 300m²</div>
+            <div class="prop-meta">
+              <span>🛏 4 Dhoma</span>
+              <span>🚿 3 Banjo</span>
+              <span>📐 220 m²</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="prop-card" style="animation-delay:.1s">
+          <div class="prop-img">
+            <img class="prop-img-bg" src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80" alt="Apartament Ulpianë" />
+            <div class="prop-badge badge-sale">Për Shitje</div>
+            <div class="prop-price-tag">€ 98,000</div>
+          </div>
+          <div class="prop-info">
+            <div class="prop-location">📍 Ulpianë, Prishtinë</div>
+            <div class="prop-name">Apartament 2+1 · Ndërtim i Ri</div>
+            <div class="prop-meta">
+              <span>🛏 2 Dhoma</span>
+              <span>🚿 1 Banjo</span>
+              <span>📐 85 m²</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="prop-card" style="animation-delay:.2s">
+          <div class="prop-img">
+            <img class="prop-img-bg" src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800&q=80" alt="Apartament Qira" />
+            <div class="prop-badge badge-rent">Me Qira</div>
+            <div class="prop-price-tag">€ 550 / muaj</div>
+          </div>
+          <div class="prop-info">
+            <div class="prop-location">📍 City Park, Prishtinë</div>
+            <div class="prop-name">Apartament 1+1 · I Mobiluar</div>
+            <div class="prop-meta">
+              <span>🛏 1 Dhomë</span>
+              <span>🚿 1 Banjo</span>
+              <span>📐 60 m²</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="prop-card" style="animation-delay:.1s">
+          <div class="prop-img">
+            <img class="prop-img-bg" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80" alt="Shtëpi Prizren" />
+            <div class="prop-badge badge-new">E Re</div>
+            <div class="prop-price-tag">€ 165,000</div>
+          </div>
+          <div class="prop-info">
+            <div class="prop-location">📍 Prizren Qendër</div>
+            <div class="prop-name">Shtëpi 3 Kate · Garazh i Përfshirë</div>
+            <div class="prop-meta">
+              <span>🛏 5 Dhoma</span>
+              <span>🚿 3 Banjo</span>
+              <span>📐 310 m²</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="prop-card" style="animation-delay:.2s">
+          <div class="prop-img">
+            <img class="prop-img-bg" src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&q=80" alt="Apartament Pejë" />
+            <div class="prop-badge badge-sale">Për Shitje</div>
+            <div class="prop-price-tag">€ 72,000</div>
+          </div>
+          <div class="prop-info">
+            <div class="prop-location">📍 Pejë</div>
+            <div class="prop-name">Apartament 2+1 · Pamje Malet</div>
+            <div class="prop-meta">
+              <span>🛏 2 Dhoma</span>
+              <span>🚿 1 Banjo</span>
+              <span>📐 78 m²</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="prop-card" style="animation-delay:.3s">
+          <div class="prop-img">
+            <img class="prop-img-bg" src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80" alt="Zyrë Prishtinë" />
+            <div class="prop-badge badge-rent">Me Qira</div>
+            <div class="prop-price-tag">€ 1,800 / muaj</div>
+          </div>
+          <div class="prop-info">
+            <div class="prop-location">📍 Zona Industriale, Prishtinë</div>
+            <div class="prop-name">Hapësirë Biznesi · 180m² Open Space</div>
+            <div class="prop-meta">
+              <span>🏢 Komerciale</span>
+              <span>🚗 2 Parkime</span>
+              <span>📐 180 m²</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <div id="stats">
+      <div class="stat-item">
+        <span class="stat-num-b" data-target="850">0</span>
+        <span class="stat-label-b">Prona të Shitura</span>
+      </div>
+      <div class="stat-item" style="animation-delay:.1s">
+        <span class="stat-num-b" data-target="1200">0</span>
+        <span class="stat-label-b">Klientë të Kënaqur</span>
+      </div>
+      <div class="stat-item" style="animation-delay:.2s">
+        <span class="stat-num-b" data-target="16">0</span>
+        <span class="stat-label-b">Vite Eksperiencë</span>
+      </div>
+      <div class="stat-item" style="animation-delay:.3s">
+        <span class="stat-num-b" data-target="98">0</span>
+        <span class="stat-label-b">% Satisfaksion</span>
+      </div>
+    </div>
+
+    <!-- SERVICES -->
+    <section id="services">
+      <div class="services-header">
+        <div class="label"><div class="label-line"></div><span>Çfarë Ofrojmë</span></div>
+        <h2 class="h2">Shërbime <em>Komplekse</em></h2>
+      </div>
+      <div class="services-grid">
+        <div class="svc-card">
+          <div class="svc-num">01</div>
+          <span class="svc-icon">🏠</span>
+          <h3 class="svc-title">Blerje Pronash</h3>
+          <p class="svc-desc">Ju ndihmojmë të gjeni pronën e përsosur sipas buxhetit dhe preferencave tuaja. Negocim profesional, proçedurë e shpejtë.</p>
+        </div>
+        <div class="svc-card" style="animation-delay:.1s">
+          <div class="svc-num">02</div>
+          <span class="svc-icon">💼</span>
+          <h3 class="svc-title">Shitje Pronash</h3>
+          <p class="svc-desc">Marketing premium, vlerësim i drejtë tregu dhe shitje në kohën dhe çmimin optimal. Transparencë totale.</p>
+        </div>
+        <div class="svc-card" style="animation-delay:.2s">
+          <div class="svc-num">03</div>
+          <span class="svc-icon">📈</span>
+          <h3 class="svc-title">Investime</h3>
+          <p class="svc-desc">Analizë e thellë tregu, identifikim të mundësive me rendiment të lartë. Portofolio i diversifikuar dhe i qëndrueshëm.</p>
+        </div>
+        <div class="svc-card" style="animation-delay:.3s">
+          <div class="svc-num">04</div>
+          <span class="svc-icon">🔑</span>
+          <h3 class="svc-title">Menaxhim Qirash</h3>
+          <p class="svc-desc">Kujdesemi për pronën tuaj kur ju jeni larg. Qiramarrës të besuar, pagesa në kohë, raporte mujore.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY US -->
+    <section id="why">
+      <div class="why-inner">
+        <div class="why-visual">
+          <div class="why-canvas-wrap">
+            <canvas id="why-canvas" width="600" height="600"></canvas>
+            <div class="why-label">Prime Estate · Architecture Visualization</div>
+          </div>
+        </div>
+        <div class="why-content">
+          <div class="label"><div class="label-line"></div><span>Filozofia Jonë</span></div>
+          <h2 class="h2">Ndërtojmë <em>Besim,</em><br>jo vetëm Marrëveshje.</h2>
+          <p class="manifesto">"Çdo pronë ka historinë e saj. Ne jemi ata që ju ndihmojmë ta gjeni tuajën."</p>
+          <div class="why-points">
+            <div class="why-point">
+              <div class="wp-num">01</div>
+              <div class="wp-text">
+                <h4>Ekspertizë Lokale</h4>
+                <p>16 vite prezencë aktive në tregun shqiptar. Njohim çdo lagje, çdo projekt, çdo mundësi.</p>
+              </div>
+            </div>
+            <div class="why-point">
+              <div class="wp-num">02</div>
+              <div class="wp-text">
+                <h4>Transparencë Absolute</h4>
+                <p>Pa tarifa të fshehura, pa surpriza. Çdo hap i proçesit dokumentohet dhe shpjegohet qartë.</p>
+              </div>
+            </div>
+            <div class="why-point">
+              <div class="wp-num">03</div>
+              <div class="wp-text">
+                <h4>Mbështetje Ligjore e Plotë</h4>
+                <p>Ekipi ynë ligjor siguron që çdo transaksion të jetë i sigurt dhe i mbrojtur ligjërisht.</p>
+              </div>
+            </div>
+            <div class="why-point">
+              <div class="wp-num">04</div>
+              <div class="wp-text">
+                <h4>Shërbim Pas Blerjes</h4>
+                <p>Marrëdhënia jonë nuk mbaron me nënshkrimin. Jemi këtu edhe pas çdo transaksioni.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEAM -->
+    <section id="team">
+      <div class="label"><div class="label-line"></div><span>Ekipi Ynë</span></div>
+      <h2 class="h2">Njerëzit <em>Pas Suksesit</em></h2>
+      <div class="team-grid">
+        <div class="team-card">
+          <div class="team-photo">
+            <img class="tp-bg" src="assets/behar.jg.jpeg" alt="Behar Kalludra" />
+          </div>
+          <div class="team-info">
+            <div class="team-name">Behar Kalludra</div>
+            <div class="team-role">CEO &amp; Themelues</div>
+            <div class="team-phone">+383 45 691 788</div>
+          </div>
+        </div>
+        <div class="team-card" style="animation-delay:.1s">
+          <div class="team-photo">
+            <img class="tp-bg" src="assets/arbnor.jpg.jpeg" alt="Arbnor Hajdari" />
+          </div>
+          <div class="team-info">
+            <div class="team-name">Arbnor Hajdari</div>
+            <div class="team-role">CEO &amp; Themelues</div>
+            <div class="team-phone">+383 56 387 577</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section id="reviews">
+      <div class="section-head">
+        <div class="label"><div class="label-line"></div><span>Çfarë Thonë</span></div>
+        <h2 class="h2">Klientët <em>Flasin</em></h2>
+      </div>
+      <div class="reviews-grid">
+        <div class="rev-card">
+          <div class="rev-stars">★★★★★</div>
+          <div class="rev-text">Prime Estate na ndihmoi të gjejmë shtëpinë e ëndrrave tona në Arbëri. Procesi ishte i shpejtë, transparent dhe profesional. Rekomandoj me zemër!</div>
+          <div class="rev-author">
+            <div class="rev-avatar">FL</div>
+            <div>
+              <div class="rev-name">Faton Llapashtica</div>
+              <div class="rev-city">📍 Prishtinë</div>
+            </div>
+          </div>
+        </div>
+        <div class="rev-card" style="animation-delay:.1s">
+          <div class="rev-stars">★★★★★</div>
+          <div class="rev-text">Shitëm apartamentin tonë në Ulpianë brenda 3 javëve. Ekipi ishte shumë i kujdesshëm dhe çmimi që morëm ishte mbi pritshmëritë tona. Faleminderit!</div>
+          <div class="rev-author">
+            <div class="rev-avatar">VB</div>
+            <div>
+              <div class="rev-name">Vjosa Berisha</div>
+              <div class="rev-city">📍 Prishtinë</div>
+            </div>
+          </div>
+        </div>
+        <div class="rev-card" style="animation-delay:.2s">
+          <div class="rev-stars">★★★★★</div>
+          <div class="rev-text">Mora me qira zyrë për biznesin tim përmes Prime Estate. Gjithçka u rregullua në kohë rekord. Profesionalizmi i tyre dallon nga çdo agjensi tjetër.</div>
+          <div class="rev-author">
+            <div class="rev-avatar">EK</div>
+            <div>
+              <div class="rev-name">Edon Krasniqi</div>
+              <div class="rev-city">📍 Prizren</div>
+            </div>
+          </div>
+        </div>
+        <div class="rev-card" style="animation-delay:.1s">
+          <div class="rev-stars">★★★★★</div>
+          <div class="rev-text">Investova në pronë të re përmes tyre dhe ishte vendimi më i mirë. Çmimet reale, asnjë fshehje, dhe mbështetje e plotë nga fillimi deri në fund.</div>
+          <div class="rev-author">
+            <div class="rev-avatar">BH</div>
+            <div>
+              <div class="rev-name">Burim Hyseni</div>
+              <div class="rev-city">📍 Gjakovë</div>
+            </div>
+          </div>
+        </div>
+        <div class="rev-card" style="animation-delay:.2s">
+          <div class="rev-stars">★★★★★</div>
+          <div class="rev-text">Si diasporë nga Gjermania, kisha frikë të investoja nga larg. Prime Estate e bëri gjithçka të sigurt dhe të lehtë. Sot kam shtëpinë time në Pejë.</div>
+          <div class="rev-author">
+            <div class="rev-avatar">AG</div>
+            <div>
+              <div class="rev-name">Ardita Gashi</div>
+              <div class="rev-city">📍 Pejë · Diasporë</div>
+            </div>
+          </div>
+        </div>
+        <div class="rev-card" style="animation-delay:.3s">
+          <div class="rev-stars">★★★★★</div>
+          <div class="rev-text">Ndërtesa jonë u shit brenda muajit të parë. Ekipi i Prime Estate e njeh tregun e Kosovës shumë mirë dhe jep këshilla të sinqerta. Do të punoj sërish me ta.</div>
+          <div class="rev-author">
+            <div class="rev-avatar">MN</div>
+            <div>
+              <div class="rev-name">Mentor Nimani</div>
+              <div class="rev-city">📍 Ferizaj</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <div id="cta">
+      <div class="cta-bg"></div>
+      <canvas id="cta-canvas"></canvas>
+      <div class="cta-content">
+        <div class="label" style="justify-content:center;margin-bottom:20px"><div class="label-line"></div><span>Fillo Sot</span><div class="label-line"></div></div>
+        <h2 class="h2">Gati të Bësh<br><em>Hapin e Parë?</em></h2>
+        <p>Konsultimi ynë i parë është gjithmonë falas dhe pa asnjë detyrim.</p>
+        <div class="cta-actions">
+          <button class="btn-primary">Rezervo Konsultim</button>
+          <button class="btn-ghost">+355 69 000 0000</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="logo" href="#" style="display:inline-flex">
+            <span class="logo-main">Prime Estate</span>
+            <span class="logo-sub" style="margin-top:4px">Pasuri të Paluajtshme</span>
+          </a>
+          <p>Agjencia më e besuar e pasurive të paluajtshme në Shqipëri. Luksi, besimi dhe rezultati — çdo herë.</p>
+        </div>
+        <div class="footer-col">
+          <h5>Pronat</h5>
+          <ul>
+            <li><a href="#">Apartamente</a></li>
+            <li><a href="#">Vilë</a></li>
+            <li><a href="#">Penthouse</a></li>
+            <li><a href="#">Zyra</a></li>
+            <li><a href="#">Tokë</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Shërbime</h5>
+          <ul>
+            <li><a href="#">Blerje</a></li>
+            <li><a href="#">Shitje</a></li>
+            <li><a href="#">Qira</a></li>
+            <li><a href="#">Investime</a></li>
+            <li><a href="#">Menaxhim</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Kontakt</h5>
+          <ul>
+            <li><a href="#">Tiranë — Blloku</a></li>
+            <li><a href="#">info@primeestate.al</a></li>
+            <li><a href="#">+355 69 000 0000</a></li>
+            <li><a href="#">Hën–Sht 09:00–18:00</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Prime Estate. Të gjitha të drejtat e rezervuara.</p>
+        <div class="footer-socials">
+          <a class="fsoc" href="#">f</a>
+          <a class="fsoc" href="#">in</a>
+          <a class="fsoc" href="#">ig</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
